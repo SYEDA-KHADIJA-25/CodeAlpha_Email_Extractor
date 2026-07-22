@@ -18,9 +18,3 @@ You will be prompted for a source `.txt` file and an output file name
 
 ## Concepts Used
 `re` (regular expressions), `os`, file handling
-
-## Note
-The brief offers three automation ideas (move files, extract emails, scrape a page
-title). This solves the email-extraction option since regex-based text parsing is
-directly relevant to forensics and log-analysis work. Say the word if you would
-rather have the file-mover or web-scraper version instead.
